@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Gradio flagged data
+.gradio/
+
+# Model files
+*.h5
+*.keras
+*.ckpt
+
+# Dataset outputs
+*.csv
+*.tsv
+
+# OS-specific
+.DS_Store
+Thumbs.db
