@@ -11,6 +11,7 @@ print(train_labels)
 train_labels = tf.keras.utils.to_categorical(train_labels)
 test_labels = tf.keras.utils.to_categorical(test_labels)
 
+# layers
 model = models.Sequential()
 model.add(layers.Conv2D(32, (3,3), activation='relu', input_shape=(28, 28, 1)))
 model.add(layers.MaxPooling2D(2,2))
